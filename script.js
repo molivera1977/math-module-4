@@ -44,6 +44,10 @@
 // Each part opens on its own. false = students locked out of that part;
 // Teacher Access still works. Set true to open.
 const SHARE_MODE    = !!window.SHARE_MODE;   // set by share.js — a visitor's link, never a student's
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed cover cut off at the top: "when i refresh,
+// why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise puts a
+// refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const WARM_UP_OPEN    = true;    // Step 1 · Warm-Up — watch, step by step, then easier questions
 const PRACTICE_A_OPEN = true;    // Step 2 · Practice — the hints read themselves aloud (Module 4: 4 parts, Marcos 11/13: Warm-Up, Practice, Review, Test)
 const REVIEW_OPEN     = true;    // Step 3 · Review — no hints, no word help (the last stop before the test) — OPEN 11/16 (Marcos: "Open both")
